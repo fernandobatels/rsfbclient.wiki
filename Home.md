@@ -1,7 +1,13 @@
-## Home
 Welcome to the rsfbclient wiki!
 
 For now this is just a placeholder as we get some wiki pages set up
+
+
+
+## Where to find us:
+* [Telegram room](https://web.telegram.org/#/im?p=@rsfbclient) (:brazil: portugues)
+* [gitter.im community](https://gitter.im/rsfbclient/rsfbclient) ( english )
+
 
 ## Wiki pages TODO:
   * outline of the project structure
